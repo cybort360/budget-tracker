@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Expense Tracker</title>
+  </head>
+  <body>
+    <div class="app">
+      <div class="welcome">Start tracking your budget</div>
+
+      <div class="balance">Balance: <span class="balance__value">0€</span></div>
+
+      <div class="movements"></div>
+
+      <div class="summary">
+        <div>Income: <span class="summary__value--in">0€</span></div>
+        <div>Expenses: <span class="summary__value--out">0€</span></div>
+        <div>Biggest Expense: <span class="summary__value--biggest">0€</span></div>
+      </div>
+
+      <form class="form">
+        <input type="number" class="form__input--amount" placeholder="Amount" />
+        <select class="form__input--type">
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+        <select class="form__input--category">
+          <option value="food">Food</option>
+          <option value="rent">Rent</option>
+          <option value="shopping">Shopping</option>
+          <option value="transport">Transport</option>
+          <option value="transport">Salary</option>
+          <option value="transport">Freelance</option>
+          <option value="other">Other</option>
+        </select>
+        <button type="submit" class="form__btn">Add</button>
+      </form>
+    </div>
+
+    <script src="sandbox.js"></script>
+  </body>
+</html>
